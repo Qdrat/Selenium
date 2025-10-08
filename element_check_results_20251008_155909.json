@@ -1,0 +1,385 @@
+{
+  "timestamp": "2025-10-08 15:58:32",
+  "browsers": [
+    "chrome",
+    "edge"
+  ],
+  "results": [
+    {
+      "site_name": "Example Domain",
+      "url": "https://example.com",
+      "browser_results": {
+        "chrome": [
+          {
+            "selector": "h1",
+            "text": "Example Domain",
+            "tag_name": "h1",
+            "size": {
+              "height": 47,
+              "width": 600
+            },
+            "location": {
+              "x": 468,
+              "y": 133
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6403908729553223
+          },
+          {
+            "selector": "p",
+            "text": "This domain is for use in illustrative examples in documents. You may use this domain in literature ...",
+            "tag_name": "p",
+            "size": {
+              "height": 48,
+              "width": 600
+            },
+            "location": {
+              "x": 468,
+              "y": 202
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6403908729553223
+          },
+          {
+            "selector": "a",
+            "text": "More information...",
+            "tag_name": "a",
+            "size": {
+              "height": 26,
+              "width": 140
+            },
+            "location": {
+              "x": 468,
+              "y": 264
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6403908729553223
+          }
+        ],
+        "edge": [
+          {
+            "selector": "h1",
+            "text": "Example Domain",
+            "tag_name": "h1",
+            "size": {
+              "height": 47,
+              "width": 600
+            },
+            "location": {
+              "x": 464,
+              "y": 133
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.9044749736785889
+          },
+          {
+            "selector": "p",
+            "text": "This domain is for use in illustrative examples in documents. You may use this domain in literature ...",
+            "tag_name": "p",
+            "size": {
+              "height": 48,
+              "width": 600
+            },
+            "location": {
+              "x": 464,
+              "y": 202
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.9044749736785889
+          },
+          {
+            "selector": "a",
+            "text": "More information...",
+            "tag_name": "a",
+            "size": {
+              "height": 26,
+              "width": 140
+            },
+            "location": {
+              "x": 464,
+              "y": 264
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.9044749736785889
+          }
+        ]
+      }
+    },
+    {
+      "site_name": "Python Official",
+      "url": "https://python.org",
+      "browser_results": {
+        "chrome": [
+          {
+            "selector": "a[href*='/downloads/']",
+            "text": "Downloads",
+            "tag_name": "a",
+            "size": {
+              "height": 56,
+              "width": 136
+            },
+            "location": {
+              "x": 417,
+              "y": 162
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.7570371627807617
+          },
+          {
+            "selector": "#id-search-field",
+            "text": "",
+            "tag_name": "input",
+            "size": {
+              "height": 42,
+              "width": 224
+            },
+            "location": {
+              "x": 963,
+              "y": 88
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.7570371627807617
+          },
+          {
+            "selector": "nav.main-navigation",
+            "text": "About\nDownloads\nDocumentation\n\nCommunity\nSuccess Stories\nNews\nEvents",
+            "tag_name": "nav",
+            "size": {
+              "height": 60,
+              "width": 1168
+            },
+            "location": {
+              "x": 176,
+              "y": 161
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.7570371627807617
+          }
+        ],
+        "edge": [
+          {
+            "selector": "a[href*='/downloads/']",
+            "text": "Downloads",
+            "tag_name": "a",
+            "size": {
+              "height": 56,
+              "width": 136
+            },
+            "location": {
+              "x": 413,
+              "y": 162
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6126389503479004
+          },
+          {
+            "selector": "#id-search-field",
+            "text": "",
+            "tag_name": "input",
+            "size": {
+              "height": 42,
+              "width": 224
+            },
+            "location": {
+              "x": 959,
+              "y": 88
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6126389503479004
+          },
+          {
+            "selector": "nav.main-navigation",
+            "text": "About\nDownloads\nDocumentation\n\nCommunity\nSuccess Stories\nNews\nEvents",
+            "tag_name": "nav",
+            "size": {
+              "height": 60,
+              "width": 1168
+            },
+            "location": {
+              "x": 172,
+              "y": 161
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6126389503479004
+          }
+        ]
+      }
+    },
+    {
+      "site_name": "GitHub",
+      "url": "https://github.com",
+      "browser_results": {
+        "chrome": [
+          {
+            "selector": ".octicon-mark-github",
+            "text": "",
+            "tag_name": "svg",
+            "size": {
+              "height": 32,
+              "width": 32
+            },
+            "location": {
+              "x": 32,
+              "y": 61
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 1.590764045715332
+          },
+          {
+            "selector": "input[placeholder*='Search']",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"input[placeholder*='Search']\"}\n  (Session info: chrome=141.0.7390.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff762a9e995+80021]\n\tGetHandleVerifier [0x0x7ff762a9e9f0+80112]\n\t(No symbol) [0x0x7ff76282060f]\n\t(No symbol) [0x0x7ff762878854]\n\t(No symbol) [0x0x7ff762878b1c]\n\t(No symbol) [0x0x7ff7628cc927]\n\t(No symbol) [0x0x7ff7628a126f]\n\t(No symbol) [0x0x7ff7628c968a]\n\t(No symbol) [0x0x7ff7628a1003]\n\t(No symbol) [0x0x7ff7628695d1]\n\t(No symbol) [0x0x7ff76286a3f3]\n\tGetHandleVerifier [0x0x7ff762d5dd4d+2960461]\n\tGetHandleVerifier [0x0x7ff762d5800a+2936586]\n\tGetHandleVerifier [0x0x7ff762d78a47+3070279]\n\tGetHandleVerifier [0x0x7ff762ab847e+185214]\n\tGetHandleVerifier [0x0x7ff762abfecf+216527]\n\tGetHandleVerifier [0x0x7ff762aa7bd4+117460]\n\tGetHandleVerifier [0x0x7ff762aa7d8f+117903]\n\tGetHandleVerifier [0x0x7ff762a8dc68+11112]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          },
+          {
+            "selector": "header",
+            "text": "Navigation Menu\nPlatform\nSolutions\nResources\nOpen Source\nEnterprise\nPricing\nSearch or jump to...\nSig...",
+            "tag_name": "header",
+            "size": {
+              "height": 77,
+              "width": 1521
+            },
+            "location": {
+              "x": 0,
+              "y": 42
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 1.590764045715332
+          }
+        ],
+        "edge": [
+          {
+            "selector": ".octicon-mark-github",
+            "text": "",
+            "tag_name": "svg",
+            "size": {
+              "height": 32,
+              "width": 32
+            },
+            "location": {
+              "x": 32,
+              "y": 61
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 1.5284881591796875
+          },
+          {
+            "selector": "input[placeholder*='Search']",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"input[placeholder*='Search']\"}\n  (Session info: MicrosoftEdge=141.0.3537.57); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff67d1a2a15+51877]\n\tGetHandleVerifier [0x0x7ff67d1a2a74+51972]\n\tGetHandleVerifier [0x0x7ff67d3593c5+1848405]\n\t(No symbol) [0x0x7ff67cf6045b]\n\t(No symbol) [0x0x7ff67cf6071b]\n\t(No symbol) [0x0x7ff67cfa1927]\n\t(No symbol) [0x0x7ff67cf8216f]\n\t(No symbol) [0x0x7ff67cf5667b]\n\t(No symbol) [0x0x7ff67cf9f3d2]\n\t(No symbol) [0x0x7ff67cf81df3]\n\t(No symbol) [0x0x7ff67cf55b36]\n\t(No symbol) [0x0x7ff67cf54d80]\n\t(No symbol) [0x0x7ff67cf55973]\n\t(No symbol) [0x0x7ff67d01e4a5]\n\t(No symbol) [0x0x7ff67d01a75d]\n\tGetHandleVerifier [0x0x7ff67d1cd253+226019]\n\tGetHandleVerifier [0x0x7ff67d1bc421+156849]\n\tGetHandleVerifier [0x0x7ff67d1c4919+190889]\n\tGetHandleVerifier [0x0x7ff67d1a9b54+80868]\n\tGetHandleVerifier [0x0x7ff67d1a9ca3+81203]\n\tGetHandleVerifier [0x0x7ff67d198226+8886]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          },
+          {
+            "selector": "header",
+            "text": "Navigation Menu\nPlatform\nSolutions\nResources\nOpen Source\nEnterprise\nPricing\nSearch or jump to...\nSig...",
+            "tag_name": "header",
+            "size": {
+              "height": 77,
+              "width": 1513
+            },
+            "location": {
+              "x": 0,
+              "y": 42
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 1.5284881591796875
+          }
+        ]
+      }
+    },
+    {
+      "site_name": "Google",
+      "url": "https://google.com",
+      "browser_results": {
+        "chrome": [
+          {
+            "selector": "[name='q']",
+            "text": "",
+            "tag_name": "textarea",
+            "size": {
+              "height": 50,
+              "width": 403
+            },
+            "location": {
+              "x": 524,
+              "y": 204
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.758796215057373
+          },
+          {
+            "selector": "input[title='Search']",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"input[title='Search']\"}\n  (Session info: chrome=141.0.7390.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff762a9e995+80021]\n\tGetHandleVerifier [0x0x7ff762a9e9f0+80112]\n\t(No symbol) [0x0x7ff76282060f]\n\t(No symbol) [0x0x7ff762878854]\n\t(No symbol) [0x0x7ff762878b1c]\n\t(No symbol) [0x0x7ff7628cc927]\n\t(No symbol) [0x0x7ff7628a126f]\n\t(No symbol) [0x0x7ff7628c968a]\n\t(No symbol) [0x0x7ff7628a1003]\n\t(No symbol) [0x0x7ff7628695d1]\n\t(No symbol) [0x0x7ff76286a3f3]\n\tGetHandleVerifier [0x0x7ff762d5dd4d+2960461]\n\tGetHandleVerifier [0x0x7ff762d5800a+2936586]\n\tGetHandleVerifier [0x0x7ff762d78a47+3070279]\n\tGetHandleVerifier [0x0x7ff762ab847e+185214]\n\tGetHandleVerifier [0x0x7ff762abfecf+216527]\n\tGetHandleVerifier [0x0x7ff762aa7bd4+117460]\n\tGetHandleVerifier [0x0x7ff762aa7d8f+117903]\n\tGetHandleVerifier [0x0x7ff762a8dc68+11112]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          },
+          {
+            "selector": "div#searchform",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"div#searchform\"}\n  (Session info: chrome=141.0.7390.55); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff762a9e995+80021]\n\tGetHandleVerifier [0x0x7ff762a9e9f0+80112]\n\t(No symbol) [0x0x7ff76282060f]\n\t(No symbol) [0x0x7ff762878854]\n\t(No symbol) [0x0x7ff762878b1c]\n\t(No symbol) [0x0x7ff7628cc927]\n\t(No symbol) [0x0x7ff7628a126f]\n\t(No symbol) [0x0x7ff7628c968a]\n\t(No symbol) [0x0x7ff7628a1003]\n\t(No symbol) [0x0x7ff7628695d1]\n\t(No symbol) [0x0x7ff76286a3f3]\n\tGetHandleVerifier [0x0x7ff762d5dd4d+2960461]\n\tGetHandleVerifier [0x0x7ff762d5800a+2936586]\n\tGetHandleVerifier [0x0x7ff762d78a47+3070279]\n\tGetHandleVerifier [0x0x7ff762ab847e+185214]\n\tGetHandleVerifier [0x0x7ff762abfecf+216527]\n\tGetHandleVerifier [0x0x7ff762aa7bd4+117460]\n\tGetHandleVerifier [0x0x7ff762aa7d8f+117903]\n\tGetHandleVerifier [0x0x7ff762a8dc68+11112]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          }
+        ],
+        "edge": [
+          {
+            "selector": "[name='q']",
+            "text": "",
+            "tag_name": "textarea",
+            "size": {
+              "height": 50,
+              "width": 403
+            },
+            "location": {
+              "x": 520,
+              "y": 220
+            },
+            "is_displayed": true,
+            "is_enabled": true,
+            "status": "found",
+            "load_time": 0.6976299285888672
+          },
+          {
+            "selector": "input[title='Search']",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"input[title='Search']\"}\n  (Session info: MicrosoftEdge=141.0.3537.57); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff67d1a2a15+51877]\n\tGetHandleVerifier [0x0x7ff67d1a2a74+51972]\n\tGetHandleVerifier [0x0x7ff67d3593c5+1848405]\n\t(No symbol) [0x0x7ff67cf6045b]\n\t(No symbol) [0x0x7ff67cf6071b]\n\t(No symbol) [0x0x7ff67cfa1927]\n\t(No symbol) [0x0x7ff67cf8216f]\n\t(No symbol) [0x0x7ff67cf5667b]\n\t(No symbol) [0x0x7ff67cf9f3d2]\n\t(No symbol) [0x0x7ff67cf81df3]\n\t(No symbol) [0x0x7ff67cf55b36]\n\t(No symbol) [0x0x7ff67cf54d80]\n\t(No symbol) [0x0x7ff67cf55973]\n\t(No symbol) [0x0x7ff67d01e4a5]\n\t(No symbol) [0x0x7ff67d01a75d]\n\tGetHandleVerifier [0x0x7ff67d1cd253+226019]\n\tGetHandleVerifier [0x0x7ff67d1bc421+156849]\n\tGetHandleVerifier [0x0x7ff67d1c4919+190889]\n\tGetHandleVerifier [0x0x7ff67d1a9b54+80868]\n\tGetHandleVerifier [0x0x7ff67d1a9ca3+81203]\n\tGetHandleVerifier [0x0x7ff67d198226+8886]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          },
+          {
+            "selector": "div#searchform",
+            "status": "not_found",
+            "error": "Message: no such element: Unable to locate element: {\"method\":\"css selector\",\"selector\":\"div#searchform\"}\n  (Session info: MicrosoftEdge=141.0.3537.57); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\nStacktrace:\n\tGetHandleVerifier [0x0x7ff67d1a2a15+51877]\n\tGetHandleVerifier [0x0x7ff67d1a2a74+51972]\n\tGetHandleVerifier [0x0x7ff67d3593c5+1848405]\n\t(No symbol) [0x0x7ff67cf6045b]\n\t(No symbol) [0x0x7ff67cf6071b]\n\t(No symbol) [0x0x7ff67cfa1927]\n\t(No symbol) [0x0x7ff67cf8216f]\n\t(No symbol) [0x0x7ff67cf5667b]\n\t(No symbol) [0x0x7ff67cf9f3d2]\n\t(No symbol) [0x0x7ff67cf81df3]\n\t(No symbol) [0x0x7ff67cf55b36]\n\t(No symbol) [0x0x7ff67cf54d80]\n\t(No symbol) [0x0x7ff67cf55973]\n\t(No symbol) [0x0x7ff67d01e4a5]\n\t(No symbol) [0x0x7ff67d01a75d]\n\tGetHandleVerifier [0x0x7ff67d1cd253+226019]\n\tGetHandleVerifier [0x0x7ff67d1bc421+156849]\n\tGetHandleVerifier [0x0x7ff67d1c4919+190889]\n\tGetHandleVerifier [0x0x7ff67d1a9b54+80868]\n\tGetHandleVerifier [0x0x7ff67d1a9ca3+81203]\n\tGetHandleVerifier [0x0x7ff67d198226+8886]\n\tBaseThreadInitThunk [0x0x7fffb202e8d7+23]\n\tRtlUserThreadStart [0x0x7fffb3488d9c+44]\n"
+          }
+        ]
+      }
+    }
+  ]
+}
